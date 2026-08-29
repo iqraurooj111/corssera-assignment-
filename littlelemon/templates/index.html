@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Little Lemon Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+  <header>
+    <div class="brand">Little Lemon</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#api">API</a>
+      <a href="/admin/">Admin</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Little Lemon</h1>
+      <h2>Chicago</h2>
+      <p>
+        Little Lemon is a family-owned Mediterranean restaurant, focused on
+        traditional recipes served with a modern twist. Book your table
+        online and explore our seasonal menu.
+      </p>
+      <a class="btn" href="#api">Reserve a Table</a>
+    </div>
+    <div class="hero-image">Restaurant photo goes here</div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Founded by two Italian brothers, Little Lemon blends classic
+      Mediterranean flavors with locally sourced ingredients. Our team is
+      passionate about delivering a warm, memorable dining experience.
+    </p>
+  </section>
+
+  <section id="menu">
+    <h2>Specials</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Greek Salad</h3>
+        <p class="price">$12.50</p>
+        <p>Crisp vegetables, olives and feta with a house dressing.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Lemon Chicken</h3>
+        <p class="price">$18.00</p>
+        <p>Grilled chicken marinated in lemon, herbs and olive oil.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Bruschetta</h3>
+        <p class="price">$9.00</p>
+        <p>Toasted bread topped with tomato, basil and garlic.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="api">
+    <h2>Developer API</h2>
+    <p>This page is served by Django. The rest of the application is a REST API built with Django REST Framework:</p>
+    <div class="api-note">
+      <p><code>/api/menu-items/</code> &mdash; list &amp; create menu items</p>
+      <p><code>/api/bookings/</code> &mdash; list &amp; create table bookings (auth required)</p>
+      <p><code>/auth/users/</code> &mdash; register a new user (Djoser)</p>
+      <p><code>/auth/jwt/create/</code> &mdash; obtain a JWT access/refresh token</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Little Lemon Restaurant. All rights reserved.
+  </footer>
+
+</body>
+</html>
